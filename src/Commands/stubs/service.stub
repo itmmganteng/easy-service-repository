@@ -1,0 +1,21 @@
+<?php
+
+namespace {namespace};
+
+use Itmm\EasyRepository\Service;
+use {repositoryInterfaceNamespace}\{repositoryInterfaceName};
+
+class {serviceName} extends Service {
+    /**
+    * don't change $this->mainRepository variable name
+    * because used in extends service class
+    */
+    protected {repositoryInterfaceName} $mainRepository;
+
+    public function __construct({repositoryInterfaceName} $mainRepository)
+    {
+        $this->mainRepository = $mainRepository;
+    }
+
+    // Define your custom methods :)
+}

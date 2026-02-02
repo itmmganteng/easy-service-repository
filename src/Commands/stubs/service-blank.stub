@@ -1,0 +1,7 @@
+<?php
+
+namespace {namespace};
+
+class {serviceName} {
+    // Define your custom methods :)
+}

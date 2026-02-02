@@ -1,0 +1,13 @@
+<?php
+
+namespace {namespace};
+
+use Illuminate\Support\Facades\Facade;
+
+class {serviceSupport} extends Facade
+{
+    protected static function getFacadeAccessor()
+    {
+        return {serviceName}::class;
+    }
+}
