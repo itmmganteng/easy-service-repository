@@ -17,6 +17,7 @@ Specific Version :
 
 | Laravel Version |  Package Version   |
 |:---------------:|:------------------:|
+|       13        |        2.x         |
 |       12        |        1.x         |
 
 Publish the config file with (Important):
